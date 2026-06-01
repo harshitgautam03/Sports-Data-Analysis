@@ -24,6 +24,24 @@ This project focuses on analyzing sports data to understand player performance, 
 - Analyzed win/loss trends
 - Found performance patterns across seasons
 
+## Visualizations
+
+### Top Goal Scorers
+
+![Top Goal Scorers](images/top_scorers.png)
+
+### Goals Distribution
+
+![Goals Distribution](images/goals_distribution.png)
+
+### Assists Analysis
+
+![Assists Analysis](images/assists_analysis.png)
+
+### Correlation Heatmap
+
+![Correlation Heatmap](images/correlation_heatmap.png)
+
 ## Files Included
 - sports_analysis.ipynb
 - sports_data.csv
